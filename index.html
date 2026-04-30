@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 2</title>
+    <link href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGQZJ6LPrzF_y2HOowge4kdPvXbaw17_RHmQ&s" rel="icon" type="image/x-icon">
+
+    <style>
+
+        .columnas {
+            display: flex;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .principal {
+            width: 70%;
+        }
+        
+        .sidebar {
+            width: 30%;
+            position: sticky;
+            top: 20px;
+            border-top: 5px solid #ff4500;
+            padding-top: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div style="padding: 20px;">
+        <img src = "https://www.rosario3.com/__export/1559661968129/sites/rosario3/arte/v2/r3-logo.svg" alt="Logo" width="200">
+    </div> 
+
+    <div class="columnas">
+
+        <div class="principal">
+            <header>
+                <h1 style="font-size: 32px; font-weight: bold; margin-top: 0;">
+                    Regreso a clases postergado en San Cristóbal: "Volver a una normalidad que nunca va a ser la misma"
+                </h1>
+            </header>
+
+            <p style="font-size: 18px;">
+                Lo dijo el ministro de Educación de Santa Fe, José Goity, luego de que se confirmara la reprogramación del retorno a las aulas en la escuela Nº 40 Mariano Moreno, donde el pasado 30 de marzo un adolescente de 15 años mató de un disparo a un alumno de 13. Las autoridades destacaron el “coraje y profesionalismo” del equipo directivo y docente del establecimiento
+            </p>
+
+            <img src = "https://www.rosario3.com/__export/1776267308492/sites/rosario3/img/2026/04/15/goity_san_cristobal.jpg_2045344936.jpg" alt = "Imagen">
+
+            <p>
+                El ministro de Educación de Santa Fe, <b>José Goity</b>, y la secretaria de Gestión Territorial Educativa, 
+                <b>Daiana Gallo Ambrosis</b>, fueron dos de las autoridades de la provincia presentes este miércoles en San Cristóbal, donde
+                <a href="https://www.rosario3.com/informaciongeneral/vuelven-las-clases-en-la-escuela-de-san-cristobal-a-mas-de-dos-semanas-del-tiroteo-fatal-20260415-0005.html" target="_blank" rel> estaba programado el retorno progresivo a clases</a>
+                en la escuela Nº 40 Mariano Moreno, escenario del tiroteo fatal el pasado 30 de marzo en el que <b>un adolescente de 15 años, Gino C.</b>,
+                mató de un escopetazo a <b>otro alumno de 13, Ian Cabrera</b>. Ese retorno a la actividad habitual –<a href="https://www.rosario3.com/informaciongeneral/san-cristobal-el-ritual-nocturno-de-los-pastores-en-la-escuela-del-tiroteo-antes-de-un-regreso-postergado-por-un-diluvio-20260415-0021.html" rel> postergado por el temporal</a>– 
+                fue definido por el ministro como <b>"el regreso a una normalidad que nunca va a ser la misma”</b>, pero que los obliga “a seguir”.
+            </p>
+        </div>
+
+        <div class = "sidebar" style="position: sticky;">
+        <h3 style="color: #ff4500; margin-top: 0%; text-align: center;">MÁS POPULAR</h3>
+        <p>Aquí iría la noticia 1...</p>
+        <p>Aquí iría la noticia 2...</p>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; background-color:#ff4500; color: white;">
+        <p>&copy; 2026 Rosario3. Todos los derechos reservados.</p>
+    </footer>
+
+    <h2 style="text-align: center; margin-top: 20px;">Inicio de Sesión</h2>
+
+    <form method="POST">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre"><br><br>
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" placeholder="Ingresa tu apellido"><br><br>
+
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="email" name="email" placeholder="Ingresa tu correo electrónico" required><br><br>
+
+        <label for="contraseña">Contraseña:</label>
+        <input type="password" id="contraseña" name="contraseña" placeholder="Ingresa tu contraseña" required><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+</html>
